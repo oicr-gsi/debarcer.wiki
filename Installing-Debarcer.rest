@@ -1,0 +1,32 @@
+Installation Guide
+===================
+
+.. contents::
+
+Debarcer has been developed and tested using Python 3.6.4. Using other versions of Python may cause errors or unwanted functionality.
+
+
+Quick Start
+-------------
+
+1. Clone the repository::
+
+    $ git clone https://github.com/oicr-gsi/debarcer.git
+
+2. Install dependencies specified in ``requirements.txt``. For ``pip``::
+
+    $ pip install -r requirements.txt
+
+3. Install debarcer using the ``setup.py`` script::
+
+    $ python setup.py install
+
+
+Installation from PyPI using the pip package manager
+-----------------------------------------------------
+Coming soon.
+
+
+Installation from Conda using the Conda package manager
+--------------------------------------------------------
+Coming soon.
