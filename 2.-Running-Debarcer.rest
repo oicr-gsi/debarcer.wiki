@@ -20,7 +20,7 @@ Arguments:
   * **-pf/--prepfile:** path to your library_prep_types.ini file. If this is not provided, Debarcer will look for a path provided in your config.
   * **-c/--config:** path to your config file, if used.
 
-For more information on the library_prep_types.ini file and how to create a new library definition, see [[Defining Library Types||Defining Library Types]].
+For more information on the library_prep_types.ini file and how to create a new library definition, see [[Defining Library Types|3. Defining Library Types]].
 
 
 UMI Grouping & Error Correction
