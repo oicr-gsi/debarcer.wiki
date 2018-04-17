@@ -8,9 +8,9 @@ Preprocessing Reads
 
 Debarcer requires that reads be reheadered before any analysis. Reheadering ``fastq`` files before alignment and indexing can be achieved using the ``preprocess`` command. Example::
 
-    $ python debarcer.py preprocess -o /path/to/output_dir -r1 /path/to/read1.fastq -r2 /path/to/read2.fastq
-      -prepname "prepname" -prepfile /path/to/library_prep_types.ini -c /path/to/config.ini
-
+    $ python debarcer.py preprocess -o /path/to/output_dir -r1 /path/to/read1.fastq
+       -r2 /path/to/read2.fastq -prepname "prepname" 
+       -prepfile /path/to/library_prep_types.ini -c /path/to/config.ini
 Arguments:
   * **-o/--output_path:** the path where the reheadered fastq files will be written. **(Required)**
   * **-r1/--read1:** the path to your first fastq file (r1 in a paired-end library). **(Required)**
@@ -28,8 +28,8 @@ UMI Grouping & Error Correction
 
 After aligning and indexing reheadered ``fastq`` files into ``bam`` (and ``bam.bai``) files, you can perform some UMI grouping and error correction on them before collapse. This is achieved with the ``group`` command. Example::
 
-    $ python debarcer.py group -o /path/to/output_dir -r chrN:posA-posB -b /path/to/bam_file.bam
-      -c /path/to/config.ini
+    $ python debarcer.py group -o /path/to/output_dir -r chrN:posA-posB 
+      -b /path/to/bam_file.bam -c /path/to/config.ini
       
 Arguments:
   * **-o/--output_path:** the path where the reheadered fastq files will be written. **(Required)**
@@ -47,8 +47,9 @@ Generating Consensus
 
 Base collapsing is handled by the ``collapse`` command. Example::
 
-    $ python debarcer.py collapse -o /path/to/output_dir -r chrN:posA-posB -b /path/to/bam_file.bam
-      -u /path/to/umi_file.umis  -c /path/to/config.ini 
+    $ python debarcer.py collapse -o /path/to/output_dir -r chrN:posA-posB
+      -b /path/to/bam_file.bam -u /path/to/umi_file.umis 
+      -c /path/to/config.ini 
 
 Arguments:
   * **-o/--output_path:** the path where the reheadered fastq files will be written. **(Required)**
@@ -64,8 +65,8 @@ Variant Calling
 
 After collapsing, VCF files can be generated from the given ``.cons`` file. Example::
 
-    $ python debarcer.py call -o /path/to/output_dir -r chrN:posA-posB -cf /path/to/cons_file.cons
-      -f 1,2,5 -c path/to/config.ini
+    $ python debarcer.py call -o /path/to/output_dir -r chrN:posA-posB 
+      -cf /path/to/cons_file.cons -f 1,2,5 -c path/to/config.ini
 
 Arguments:
   * **-o/--output_path:** the path where the reheadered fastq files will be written. **(Required)**
