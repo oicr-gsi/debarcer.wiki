@@ -24,8 +24,10 @@ Quick Start
 
 Installation from PyPI using the pip package manager
 -----------------------------------------------------
-Coming soon.
 
+Debarcer can be installed through the Python Package Index (PyPI). Using pip, this can be accomplished with the following command::
+
+    $ pip install debarcer
 
 Installation from Conda using the Conda package manager
 --------------------------------------------------------
