@@ -29,6 +29,3 @@ Debarcer can be installed through the Python Package Index (PyPI). Using pip, th
 
     $ pip install debarcer
 
-Installation from Conda using the Conda package manager
---------------------------------------------------------
-Coming soon.
