@@ -17,7 +17,7 @@ Importing
 
 Once Debarcer is installed as a site-package, simply add ``import debarcer`` to your script to gain access to the following methods:
 
-* **debarcer.preprocess_reads:** arguments identical to ``debarcer.py preprocess``
-* **debarcer.group_umis:** arguments identical to ``debarcer.py group``
-* **debarcer.collapse:** arguments identical to ``debarcer.py collapse``
-* **debarcer.call_variants:** arguments identical to ``debarcer.py call``
+* **debarcer.preprocess_reads(args):** arguments identical to ``debarcer.py preprocess``
+* **debarcer.group_umis(args):** arguments identical to ``debarcer.py group``
+* **debarcer.collapse(args):** arguments identical to ``debarcer.py collapse``
+* **debarcer.call_variants(args):** arguments identical to ``debarcer.py call``
