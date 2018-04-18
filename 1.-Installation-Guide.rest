@@ -1,7 +1,7 @@
 Installation Guide
 ===================
 
-.. contents::
+.. Contents::
 
 Debarcer has been developed and tested using Python 3.6.4. Using other versions of Python may cause errors or unwanted functionality.
 
