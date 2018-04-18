@@ -1,0 +1,23 @@
+Using Debarcer as a Module
+===========================
+
+.. Contents:
+
+Most of the wiki has assumed that Debarcer will be used a command-line tool. In this section, we briefly outline the steps that can be taken to use Debarcer instead as a Python module that can be used within your own Python application. 
+
+
+Installing as a Module
+-----------------------
+
+If you installed Debarcer via PyPI (i.e. with ``pip install``), it will be installed as a site-package by default and no additional work needs to be done. However, if you downloaded Debarcer from source and wish to access it globally, you will need to move the *contents* of the ``debarcer`` directory to your Python modules directory (this will usually be located somewhere like ``/usr/lib/python3.6``).
+
+
+Importing
+----------
+
+Once Debarcer is installed as a site-package, simply add ``import debarcer`` to your script to gain access to the following methods:
+
+* **debarcer.preprocess_reads:** arguments identical to ``debarcer.py preprocess``
+* **debarcer.group_umis:** arguments identical to ``debarcer.py group``
+* **debarcer.collapse:** arguments identical to ``debarcer.py collapse``
+* **debarcer.call_variants:** arguments identical to ``debarcer.py call``
