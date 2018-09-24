@@ -13,7 +13,7 @@ Quick Start
 
     $ git clone https://github.com/oicr-gsi/debarcer.git
 
-2. Install dependencies specified in ``requirements.txt``. For ``pip``::
+2. Ensure you have access to host: xfer.hpc.oicr.on.ca. Then install dependencies specified in ``requirements.txt``. For ``pip``::
 
     $ pip install -r requirements.txt
 
