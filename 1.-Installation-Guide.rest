@@ -22,7 +22,7 @@ Quick Start
     $ python setup.py install
 
 *Note: If 'Permission Denied' error is received when entering the commands, above, add option ``--user`` (i.e 
-$ pip install --user -r requirements.txt
+$ pip install --user -r requirements.txt)
 
 Installation from PyPI using the pip package manager
 -----------------------------------------------------
