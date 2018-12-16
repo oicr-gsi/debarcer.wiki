@@ -77,4 +77,30 @@ Arguments:
 
 A VCF file for each specified family size will be created in your output directory. Note that these family sizes must correspond with sizes used with the ``collapse`` command. By default this is 0 (uncollapsed), 1, 2, and 5, but these can be changed by modifying ``min_family_sizes`` in your config file.
 
+Run UMI Grouping, Collapse and Variant Calling Across Multiple Intervals
+-------------------------------------------------------------------------
 
+Provided a BED file with multiple regions and an aligned, index & sorted BAM file, this module will run UMI grouping, collapse and variant calling across all intervals, in parallel. UMI files & merged UMI data file, CONS files & merged CONS file, and VCF files will be generated. Example::
+
+    $ python debarcer.py run-o /path/to/output_dir -b /path/to/bam_file.bam 
+      -be /path/to/bed_file.bed -c path/to/config.ini
+
+Arguments:
+  * **-o/--output_path:** the path where the output .umi, .cons & .vcf files will be written. **(Required)**
+  * **-b/--bam_file:** path to your .bam file. If this is not provided, Debarcer will look for a path provided in your config. **(Required)**
+  * **-be/--bed_file:** path to your .bed file. **(Required)**
+  * **-c/--config:** path to your config file, if used.
+
+Plot
+------
+
+After generating UMI data file(s) and CONS file(s) plots can be generated for each data file. Example::
+
+    $ python debarcer.py plot -o /path/to/output_dir -c /path/to/cons_file.cons 
+      -u /path/to/umi_datafile.vcf -uf umi_flag -cf cons_flag
+Arguments:
+  * **-o/--output_path:** the path where the reheadered fastq files will be written. **(Required)**
+  * **-c/--region:** path to .cons file.
+  * **-u/--umi_datafile:** path to your .vcf umi data file.
+  * **-uf/--umi_flag:** pass 'all' or 'rs' as a parameter, to generate all or region-specific umi plots, respectively.
+  * **-cf/--cons_flag:** pass 'all' as a parameter, to generate all cons plots.
