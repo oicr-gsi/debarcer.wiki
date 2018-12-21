@@ -89,6 +89,7 @@ Arguments:
   * **-o/--output_path:** the path where the output .umi, .cons & .vcf files will be written. **(Required)**
   * **-b/--bam_file:** path to your .bam file. If this is not provided, Debarcer will look for a path provided in your config. **(Required)**
   * **-be/--bed_file:** path to your .bed file. **(Required)**
+  * **-id/--run_id:** Unique Run ID. **(Required)**
   * **-c/--config:** path to your config file, if used.
 
 Plot
